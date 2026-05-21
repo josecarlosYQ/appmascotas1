@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1066726007558",
+    "project_id": "appmascotas-a98e1",
+    "storage_bucket": "appmascotas-a98e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066726007558:android:454273dbc0895dca68f487",
+        "android_client_info": {
+          "package_name": "com.ejemplo.appmascotas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3z_2u3n9fF-DhU3eJMRie31B13lj82rc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
